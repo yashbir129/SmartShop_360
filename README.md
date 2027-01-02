@@ -52,7 +52,25 @@ SmartShop360/
 
 ## Setup
 
-Coming soon.
+### Frontend
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+### Figma connection
+
+The workspace includes the Figma MCP server and recommends the official Figma VS Code extension.
+
+1. Open VS Code and install the recommended Figma extension.
+2. Open **Extensions: Show Recommended Extensions** and select Figma.
+3. Open the command palette and use **MCP: List Servers**.
+4. Start the `figma` server and complete Figma sign-in when prompted.
+5. Once authenticated, open the Figma file and share or copy a frame/design link into the chat.
 
 ## Project Status
 
